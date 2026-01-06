@@ -1,0 +1,297 @@
+body {
+    margin: 0;
+    padding: 0%;
+    background-color: #34495E;
+    font-family: 'Lexend', sans-serif;
+}
+.img-langue {
+    max-height: 40px;
+    max-width: 100px;
+}
+
+header {
+    background-color: #34495E;
+    display: flex;
+    justify-content: space-around;
+}
+
+.space {
+    display: flex;
+    align-items: center;
+}
+
+.img-logo {
+    max-width: 150px;
+    max-height: 150px;
+}
+
+.menu-l, .menu-a, .dropdown {
+    display: flex;
+    align-items: center;
+}
+
+.menu-a a {
+    text-decoration: none;
+    padding: 15px;
+    color: bisque;
+    border-radius: 5px;
+    font-family: 'Lexend', sans-serif;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+    text-align: center;
+}
+
+.dropbtn {
+    cursor: pointer;
+    padding: 15px;
+    border-radius: 5px;
+    color: bisque;
+    font-family: 'Lexend', sans-serif;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #fff;
+    min-width: 100px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    padding: 10px 0;
+    border-radius: 5px;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 5px 10px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dropdown-content a:hover {
+    background-color: white;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+main img {
+    max-width: 1024px;
+    max-height: 1024px;
+}
+
+.orange {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #E67E22;
+}
+
+.orange span {
+    padding: 15px;
+    font-size: medium;
+    font-family: 'Lexend', sans-serif;
+    color: bisque;
+}
+
+
+
+
+
+
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: auto;
+}
+
+.story, .content-row {
+    text-align: center; 
+    max-width: 1000px;
+    margin-top: 50px; 
+    background-color: #fff;
+    border-radius: 15px;
+}
+
+.story p, .content-row .text p {
+    color: #555 ;
+}
+
+.story h2, .content-row .text h2 {
+    color: #E67E22;
+}
+
+.story p strong, .content-row .text p strong{
+    color: black ;
+}
+
+
+.pierre{
+    display: block;
+    justify-content: center;
+}
+
+.pierre img{
+    max-width: 200px;
+}
+
+.hugo{
+    display: block;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.hugo img{
+    max-width: 200px;
+}
+
+.marc{
+    display: block;
+    justify-content: center;
+    padding-top: 50px;
+
+}
+
+.marc img{
+    max-width: 200px;
+}
+
+
+
+
+/* Temoignage */
+.text .image img{
+    max-width: 75px;
+}
+
+
+footer {
+    background-color: #34495E;
+    color: bisque;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer-section {
+    margin: 0 20px;
+}
+
+.footer-section h4 {
+    font-family: "Lexend", sans-serif;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.footer-section ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.footer-section ul li a:hover {
+    text-decoration: underline;
+}
+
+.footer-section form {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-section button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #E67E22;
+    color: bisque;
+    cursor: pointer;
+}
+
+.footer-section button:hover {
+    background-color: #E67E22;
+}
+
+/* correction*/
+
+body, a, p, span, h2, h1 {
+    font-family: 'Lexend', sans-serif;
+    color: bisque;
+}
+
+label {
+    color: black;
+}
+
+.orange {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #E67E22;
+}
+
+.orange2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #E67E22;
+    margin-top: 100px;  
+}
+
+.footer-section p{
+    color: white;
+}
+
+.text p{
+    margin-left: 10px;
+    margin-right: 10px;
+
+}
+
+.orange span {
+    padding: 15px;
+    font-size: medium;
+    color: #fff;
+}
+
+.orange2 p {
+    font-size: medium;
+    color: #fff;
+}
+
+.reseau img {
+    max-height: 30px;
+    max-width: 30px;
+    margin-right: 10px;
+}
+
+.drapeau img {
+    max-height: 3rem;
+    max-width: 3rem;
+    margin-bottom: 5px;
+}
+
+.drapeau {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    padding: 0;
+}

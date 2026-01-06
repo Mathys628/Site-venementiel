@@ -1,0 +1,353 @@
+body {
+    background-color: #34495E;
+    margin: 0%;
+    padding: 0%;
+}
+
+.img-langue {
+    max-height: 40px;
+    max-width: 100px;
+}
+
+body, a, p, span, h2, h1{
+    font-family: 'Lexend', sans-serif;
+    color: bisque;
+}
+.bl{
+    color: black;
+}
+/* Header */
+header {
+    background-color: #34495E;
+    display: flex;
+    justify-content: space-around;
+}
+
+.space {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo a {
+    display: inline-block;
+}
+
+.img-logo {
+    max-width: 150px;
+    max-height: 150px;
+}
+
+.menu-a a {
+    font-family: "Lexend", sans-serif;
+    text-decoration: none;
+    padding: 15px;
+    color: bisque;
+    border-radius: 5px;
+}
+
+.menu-l {
+    display: flex;
+    align-items: center;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+    text-align: center;
+}
+
+.dropbtn {
+    cursor: pointer;
+    padding: 15px;
+    border-radius: 5px;
+    font-family: "Lexend", sans-serif;
+    color: bisque;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #fff;
+    min-width: 100px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    padding: 10px 0;
+    border-radius: 5px;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 5px 10px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dropdown-content a:hover {
+    background-color: white;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+h1 {
+    color: bisque; /* Couleur orange */
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Conteneur du formulaire */
+.form-container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Blocs du formulaire */
+.form-block {
+    flex: 1 1 45%;  /* Ajuste pour avoir deux blocs par ligne, ajustez la valeur selon vos besoins */
+    margin-bottom: 15px; /* Réduit l'espacement entre les blocs */
+}
+
+/* Champ de saisie */
+input, select, textarea {
+    width: 100%; /* Assurez-vous que les champs remplissent leur conteneur */
+    padding: 8px; /* Réduit la taille du padding */
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box; /* Empêche les éléments de dépasser */
+}
+
+/* Ajustement pour "Si le régime est 'autres', veuillez préciser :" */
+textarea#reg {
+    width: 100%;
+    padding: 6px;
+    font-size: 13px;
+    height: 40px;  /* Réduit la hauteur */
+    resize: vertical;  /* Permet à l'utilisateur de redimensionner la hauteur */
+}
+
+/* Autres ajustements pour les champs de saisie */
+input[type="text"], input[type="email"], input[type="number"], select, textarea {
+    max-width: 100%;
+    box-sizing: border-box; /* Pour que le padding soit inclus dans la largeur */
+}
+
+/* Boutons */
+button {
+    padding: 10px 20px; /* Réduit le padding du bouton */
+    font-family: "Lexend", sans-serif;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px; /* Réduit la taille du texte */
+    width: 48%;
+    margin-top: 10px;
+}
+
+/* Boutons */
+button[type="submit"] {
+    background-color: #E67E22; /* Couleur orange */
+    color: white;
+    border: none;
+}
+
+button[type="reset"] {
+    background-color: #E67E22;
+    color: white;
+    border: none;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* Design du formulaire */
+select {
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.poulet{
+    max-width: 50%;
+}
+
+video{
+    max-width: 50%;
+}
+
+/* Media queries pour améliorer la réactivité */
+@media (max-width: 768px) {
+    .form-container {
+        display: block;
+    }
+
+    .form-block {
+        width: 100%;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+        margin-top: 10px;
+    }
+}
+
+/* Ajout pour aligner la case à cocher et le texte */
+.block label {
+    display: flex;
+    align-items: center;
+    justify-content: center;  /* Aligne la case et le texte sur la même ligne */
+    gap: 10px;  /* Espacement entre la case et le texte */
+}
+
+input[type="checkbox"] {
+    margin: 0;  /* Enlève l'espacement par défaut autour de la case à cocher */
+}
+
+
+
+/* Footer Section */
+footer {
+    background-color: #34495E;
+    color: bisque;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer-section {
+    margin: 0 20px;
+}
+
+.footer-section p{
+    color: white;
+}
+
+.footer-section h4 {
+    font-family: "Lexend", sans-serif;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.footer-section ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.footer-section ul li a:hover {
+    text-decoration: underline;
+}
+
+.footer-section form {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-section button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #E67E22;
+    color: bisque;
+    cursor: pointer;
+}
+
+.footer-section button:hover {
+    background-color: #E67E22;
+}
+
+/* Language Dropdown */
+.drapeau img {
+    max-height: 3rem;
+    max-width: 3rem;
+    margin-bottom: 5px;
+}
+
+.drapeau {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.reseau {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.reseau ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.reseau li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.reseau img {
+    max-height: 30px;
+    max-width: 30px;
+    margin-right: 10px;
+}
+
+.reseau a {
+    text-decoration: none;
+    color: white;
+}
+
+main {
+    background-color: #f9f9f9;
+}
+
+body, a, p, h2 {
+    font-family: 'Lexend', sans-serif;
+    color: rgb(0, 0, 0);
+}
+
+
+
+.orange {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #E67E22;
+    padding: 15px;
+}
+
+.orange span {
+    font-size: medium;
+    color: #fff;
+    font-family: 'Lexend',sans-serif;
+}
+
+
+

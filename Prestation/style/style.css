@@ -1,0 +1,272 @@
+body {
+    margin: 0;
+    padding: 0;
+    border-color: #34495E;
+    font-family: 'Lexend', sans-serif; 
+}
+
+img {
+    height: 250px;
+}
+
+.img-langue {
+    max-height: 40px;
+    max-width: 100px;
+}
+h2, p ,span{
+    font-family: 'Lexend', sans-serif; 
+    color: bisque;
+}
+
+strong{
+    color: #E67E22;
+}
+
+/* Header */
+header {
+    background-color: #34495E;
+    display: flex;
+    justify-content: space-around;
+    font-family: 'Lexend', sans-serif; 
+}
+
+.img-logo{
+    height: 150px;
+    width: 150px;
+
+}
+
+
+.space {
+    display: flex;
+    align-items: center;
+}
+
+.menu-a a {
+    font-family: "Lexend", sans-serif;
+    text-decoration: none;
+    padding: 15px;
+    color: bisque;
+    border-radius: 5px;
+}
+
+.menu-l, .dropdown {
+    display: flex;
+    align-items: center;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+    text-align: center;
+}
+
+.dropbtn {
+    cursor: pointer;
+    padding: 15px;
+    border-radius: 5px;
+    font-family: "Lexend", sans-serif;
+    color: bisque;
+}
+.img-langue{
+    max-height: 40px;
+    max-width: 100px;
+}
+
+.drapeau img {
+    max-height: 40px;
+    max-width: 100px;
+    margin-bottom: 5px;
+}
+
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #fff;
+    min-width: 100px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    padding: 10px 0;
+    border-radius: 5px;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 5px 10px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dropdown-content a:hover {
+    background-color: white;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+section{
+    display: flex;
+    justify-content: center;
+    background-color: #34495E;
+}
+
+.big-repas{
+    display: block;
+    justify-content: center;
+    max-width: 900px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    padding: 100px;
+    padding-top: 50px;
+    background-color: #fff;
+    border-radius: 15px;
+}
+
+.dishes{
+    margin-left: 40%;
+    margin-bottom: 40px;
+    color: #E67E22;
+}
+
+.top-repas{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 75px;
+    background-color: #34495E;
+    border-radius: 15px;
+    padding: 40px;
+
+}
+.repas-un{
+    display: block;
+    justify-content: center;
+}
+.repas-deux{
+    margin-left: 50px;
+}
+
+.imgp{
+    display: flex;
+    justify-content: center;
+}
+
+.down-repas{
+    display: flex;
+    background-color: #34495E;
+    border-radius: 15px;
+    padding: 40px;
+    
+}
+
+
+
+.repas-quatre{
+    margin-left: 50px;
+}
+
+
+.reserver{
+    margin-left: 40%;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: #E67E22;
+    color: bisque;
+    border: 0px;
+    cursor: pointer;
+}
+
+.orange {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #E67E22;
+}
+
+.orange span {
+    padding: 15px;
+    font-size: medium;
+    font-family: 'Lexend',sans-serif;
+    color:#fff
+}
+
+.orange p {
+    font-size: medium;
+    color: #fff;
+    font-family: 'Lexend',sans-serif;
+}
+
+
+/* Footer */
+footer {
+    background-color: #34495E;
+    color: bisque;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer-section {
+    margin: 0 20px;
+}
+
+.footer-section h4 {
+    font-family: "Lexend", sans-serif;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.footer-section p {
+    color: white;
+}
+.footer-section ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.footer-section ul li a:hover {
+    text-decoration: underline;
+}
+
+.footer-section form {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-section button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #E67E22;
+    color: bisque;
+    cursor: pointer;
+}
+
+.footer-section button:hover {
+    background-color: #E67E22;
+}
+
+
+.reseau img {
+    max-height: 30px;
+    max-width: 30px;
+    margin-right: 10px;
+}
+
+.reserver span{
+    color: white;
+}

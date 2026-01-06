@@ -1,0 +1,286 @@
+/* Global Styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Lexend", sans-serif;
+    background-color: #34495E;
+}
+.img-langue {
+    max-height: 40px;
+    max-width: 100px;
+}
+p, span {
+    color: #ECF0F1;
+}
+
+/* Header */
+header {
+    background-color: #34495E;
+    display: flex;
+    justify-content: space-around;
+}
+
+.space {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo a {
+    display: inline-block;
+}
+
+.img-logo {
+    max-width: 150px;
+    max-height: 150px;
+}
+
+.menu-a a {
+    font-family: "Lexend", sans-serif;
+    text-decoration: none;
+    padding: 15px;
+    color: bisque;
+    border-radius: 5px;
+}
+
+.menu-l {
+    display: flex;
+    align-items: center;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+    text-align: center;
+}
+
+.dropbtn {
+    cursor: pointer;
+    padding: 15px;
+    border-radius: 5px;
+    font-family: "Lexend", sans-serif;
+    color: bisque;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #fff;
+    min-width: 100px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    padding: 10px 0;
+    border-radius: 5px;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 5px 10px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dropdown-content a:hover {
+    background-color: white;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Contact Section */
+.contact-container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.contact-container h2 {
+    text-align: center;
+    font-size: 2em;
+    color: #E67E22;
+}
+
+/* Contact Form */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Form Actions */
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 1.1em;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Arial', sans-serif;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"] {
+    background-color: #E67E22;
+    color: white;
+    border: none;
+}
+
+button[type="reset"] {
+    background-color: #E67E22;
+    color: white;
+    border: none;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* Footer Section */
+footer {
+    background-color: #34495E;
+    color: bisque;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer-section {
+    margin: 0 20px;
+}
+
+.footer-section h4 {
+    font-family: "Lexend", sans-serif;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.footer-section ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.footer-section ul li a:hover {
+    text-decoration: underline;
+}
+
+.footer-section form {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-section button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #E67E22;
+    color: bisque;
+    cursor: pointer;
+}
+
+.footer-section button:hover {
+    background-color: #E67E22;
+}
+
+/* Language Dropdown */
+.drapeau img {
+    max-height: 3rem;
+    max-width: 3rem;
+    margin-bottom: 5px;
+}
+
+.drapeau {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.reseau {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.reseau ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.reseau li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.reseau img {
+    max-height: 30px;
+    max-width: 30px;
+    margin-right: 10px;
+}
+
+.reseau a {
+    text-decoration: none;
+    color: white;
+}
+
+main {
+    background-color: #f9f9f9;
+}
+
+.orange {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #E67E22;
+}
+
+.orange span {
+    padding: 15px;
+    font-size: medium;
+    color: #fff;
+}
+

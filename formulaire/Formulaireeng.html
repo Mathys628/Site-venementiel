@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;700&display=swap" rel="stylesheet">
+    <title>Sample Form with Time Slots</title>
+    <link rel="stylesheet" href="stylefor.css">
+</head>
+<body>
+
+    <header>
+        <div class="space">
+            <div class="logo">
+                <a href="../HomePage/Homeeng.html">
+                    <img src="../images/logo.png" class="img-logo" alt="Gout'Art Logo">
+                </a>
+            </div>
+            <div class="menu-a">
+                <a href="../formulaire/Formulaireeng.html">Book a Session</a>
+                <a href="../Prestation/indexengl.html">Recipes</a>
+                <a href="../createur/createureng.html">Founders</a>
+                <a href="../QuiSommeNous/indexeng.html">About Us</a>
+                <a href="../contact/contacteng.html">Contact</a>
+            </div>
+        </div>
+        <div class="menu-l">
+            <div class="dropdown">
+                <div class="dropbtn"><img class="img-langue" src="../images/UK.png" alt=""></div>
+                <div class="dropdown-content">
+                    <div class="drapeau">
+                        <a href="./Formulaireeng.html"><img src="../images/UK.png" alt=""></a>
+                        <a href="./Formulaire.html"><img src="../images/France.png" alt=""></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="orange">
+            <span data-lang-fr="Come and spend an enjoyable session and tantalise your taste buds with our cookery workshops. Learn how to prepare delicious dishes in a warm and friendly atmosphere." data-lang-en="Come and spend an enjoyable session and tantalise your taste buds with our cookery workshops. Learn how to prepare delicious dishes in a warm and friendly atmosphere.">We are here to help you!</span>
+        </div>
+    </main>
+
+    <h1>Reservation for Cooking Workshop</h1>
+
+    <div class="form-container">
+        <form action="/submit-reservation" method="post">
+            <div class="form-block">
+                <label src="bl" for="nom">Name:</label>
+                <input type="text" id="nom" name="nom" placeholder="Your name" required>
+            </div>
+
+            <div class="form-block">
+                <label src="bl" for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Your email" required>
+            </div>
+
+            <div class="form-block">
+                <label src="bl" for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Your password" required>
+            </div>
+
+            <div class="form-block">
+                <label src="bl" for="age">Age:</label>
+                <input type="number" id="age" placeholder="Your age" name="age" min="1" required>
+            </div>
+
+            <div class="form-block">
+                <label src="bl" for="genre">Gender:</label>
+                <select id="genre" name="genre">
+                    <option value="homme">Male</option>
+                    <option value="femme">Female</option>
+                </select>
+            </div>
+
+            <div class="form-block">
+                <label src="bl" for="telephone">Phone Number:</label>
+                <input type="tel" id="telephone" name="telephone" pattern="[0-9]{10}" placeholder="+44 6 12 34 56 78" required>
+            </div>
+
+            <div class="form-block">
+                <label src="bl" for="date">Date:</label>
+                <input type="date" id="date" name="date" required>
+            </div>
+
+            <div class="form-block">
+                <label for="heure">Time:</label>
+                <select id="heure" name="heure" required>
+                    <option value="11h00">11:00 AM</option>
+                    <option value="12h00">12:00 PM</option>
+                    <option value="13h00">1:00 PM</option>
+                    <option value="14h00">2:00 PM</option>
+                    <option value="15h00">3:00 PM</option>
+                    <option value="16h00">4:00 PM</option>
+                    <option value="17h00">5:00 PM</option>
+                    <option value="18h00">6:00 PM</option>
+                    <option value="19h00">7:00 PM</option>
+                    <option value="20h00">8:00 PM</option>
+                    <option value="21h00">9:00 PM</option>
+                </select>
+            </div>
+
+            <div class="form-block">
+                <label for="duree">Duration:</label>
+                <select id="duree" name="duree" required>
+                    <option value="60">1 hour</option>
+                    <option value="90">1 hour 30 minutes</option>
+                    <option value="120">2 hours</option>
+                </select>
+            </div>
+
+            <div class="form-block">
+                <label for="participants">Number of Participants:</label>
+                <input type="number" id="participants" name="participants" min="1" max="3" required>
+            </div>
+
+            <div class="form-block">
+                <label for="regime">Dietary Restrictions:</label>
+                <select id="regime" name="regime" required>
+                    <option value="aucun">None</option>
+                    <option value="vegan">Vegan</option>
+                    <option value="vegetarien">Vegetarian</option>
+                    <option value="halal">Halal</option>
+                    <option value="autres">Other</option>
+                </select>
+            </div>
+
+            <div class="form-block">
+                <label for="reg">If "Other," please specify:</label>
+                <textarea id="reg" name="reg" placeholder="Please specify"></textarea>
+            </div>
+
+            <div class="form-block">
+                <label for="message">Message (optional):</label>
+                <textarea id="message" name="message" rows="4"></textarea>
+            </div>
+
+            <div class="media-section">
+                <a href="https://www.youtube.com/watch?v=OOKOzx_kHQ8" target="_blank">
+                    <img class="poulet" src="top-view-table-full-delicious-food-composition.jpg" alt="Clickable Image">
+                </a>
+
+                <video controls>
+                    <source src="Apprenez la cuisine africaine avec Le Chef Anto _ Trailer Officiel _ TCHAC.CO.mp4" type="video/mp4">
+                    Your browser does not support HTML5 video.
+                </video>
+            </div>
+
+            <div class="block">
+                <label>
+                    <input type="checkbox" name="conditions" required>
+                    I accept the terms and conditions
+                </label>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit">Book Now</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+    </div>
+    <br>
+
+    <div class="orange">
+        <p>&copy; 2024 Le Goût'Art. All rights reserved.</p>
+    </div>
+
+    <footer>
+        <div class="footer-section">
+            <h4>Contact</h4>
+            <p>Email: contact@goutart.com</p>
+            <p>Phone: +33 1 23 45 67 89</p>
+        </div>
+        <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="../HomePage/Homeeng.html">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="../contact/contacteng.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="reseau">
+                <ul>
+                    <li><img class="footer_img" src="../images/facebook.png" alt=""><a href="#">Facebook</a></li>
+                    <li><img class="footer_img" src="../images/twitter.png" alt=""><a href="#">X</a></li>
+                    <li><img class="footer_img" src="../images/instagram.png" alt=""><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

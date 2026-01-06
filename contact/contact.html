@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gout'Art | Page d'accueil</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;700&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+    <header>
+        <div class="space">
+            <div class="logo">
+                <a href="../HomePage/Home.html">
+                    <img src="../images/logo.png"  class="img-logo" alt="Logo Gout'Art">
+                </a>
+            </div>
+            <div class="menu-a">
+                <a href="../formulaire/Formulaire.html">Reserver une séance</a>
+                <a href="../Prestation/index.html">Recettes</a>
+                <a href="../createur/createur.html">Fondateurs</a>
+                <a href="../QuiSommeNous/index.html">Qui sommes-nous ?</a>
+                <a href="../contact/contact.html">Contact</a>
+            </div>
+        </div>
+        <div class="menu-l">
+            <div class="dropdown">
+                <div class="dropbtn"><img class="img-langue" src="../images/France.png" alt=""></div>
+                <div class="dropdown-content">
+                    <div class="drapeau">
+                        <a href="./contact.html" ><img src="images/France.png" alt=""></a>
+                        <a href="./contacteng.html" ><img src="images/UK.png" alt=""></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="orange">
+            <span data-lang-fr="Venez passer une séance agréable et éveiller vos papilles avec nos ateliers de cuisine. Apprenez à préparer des plats délicieux dans une ambiance conviviale et chaleureuse" data-lang-en="Come and spend an enjoyable session and tantalise your taste buds with our cookery workshops. Learn how to prepare delicious dishes in a warm and friendly atmosphere.">Nous sommes là pour vous aider !</span>
+        </div>
+        
+        
+    </main>
+
+
+    <!-- Contact Section -->
+    <section class="contact-container">
+        <h2>Nous contacter</h2>
+        
+        <div class="contact-form">
+            <form action="/submit-contact" method="post">
+                <div class="form-group">
+                    <label for="name">Nom :</label>
+                    <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" name="email" placeholder="Votre email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message :</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit">Envoyer</button>
+                    <button type="reset">Réinitialiser</button>
+                </div>
+            </form>
+        </div>
+    </section>
+    
+    <div class="orange">
+        <p>&copy; 2024 Le Goût'Art. Tous droits réservés.</p>
+    </div>
+
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-section">
+            <h4>Contact</h4>
+            <p>Email : contact@goutart.com</p>
+            <p>Téléphone : +33 1 23 45 67 89</p>
+        </div>
+        <div class="footer-section">
+            <h4>Liens rapides</h4>
+            <ul>
+                <li><a href="../HomePage/Home.html">Accueil</a></li>
+                <li><a href="#">À propos</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="../contact/contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Suivez-nous</h4>
+            <div class="reseau">
+                <ul>
+                    <li><img class="footer_img" src="../images/facebook.png" alt=""><a href="#">Facebook</a></li>
+                    <li><img class="footer_img" src="../images/twitter.png" alt=""><a href="#">X</a></li>
+                    <li><img class="footer_img" src="../images/instagram.png" alt=""><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
